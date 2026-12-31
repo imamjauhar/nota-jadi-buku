@@ -17,7 +17,9 @@ The model never adds anything up, and no number on the screen was written by it.
 
 ## Try it
 
-Node.js 22 or newer. There is nothing to install.
+In the browser: **[nota-jadi-buku.vercel.app](https://nota-jadi-buku.vercel.app)**
+
+On your own computer, with Node.js 22 or newer. There is nothing to install.
 
 ```bash
 cp .env.example .env      # add your Nebius Token Factory key
