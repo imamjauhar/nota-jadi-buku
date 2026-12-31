@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nota Jadi Buku</title>
+<meta name="description" content="Photos of receipts and one-line messages become a checked cash book. For small sellers in Indonesia.">
+<meta name="theme-color" content="#a41d2b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 data-t="title">Nota Jadi Buku</h1>
+    <p data-t="lead"></p>
+  </div>
+  <div class="tools">
+    <div class="languages" role="group" aria-label="Bahasa, language">
+      <button type="button" data-language="id">Indonesia</button>
+      <button type="button" data-language="en">English</button>
+    </div>
+  </div>
+</header>
+
+<p class="demo-banner" id="demo-banner" data-t="demo_banner" hidden></p>
+
+<main>
+  <section class="slip" aria-labelledby="slip-title">
+    <div class="slip-head">
+      <h2 id="slip-title" data-t="slip_title"></h2>
+      <span class="slip-number" id="slip-number" aria-hidden="true"></span>
+    </div>
+    <form id="slip-form" novalidate>
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" class="visually-hidden">
+        <strong data-t="drop"></strong>
+        <span data-t="drop_hint"></span>
+        <span class="as-button" data-t="pick"></span>
+      </label>
+      <label class="field" for="message"><span data-t="or_write"></span></label>
+      <div class="message-row">
+        <textarea id="message" rows="2" maxlength="2000"></textarea>
+        <button class="primary" type="submit" id="read" data-t="read"></button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </form>
+    <div class="examples">
+      <p data-t="try_examples"></p>
+      <div class="example-row" id="examples"></div>
+    </div>
+  </section>
+
+  <section class="book" aria-labelledby="book-title">
+    <div class="months" id="months" role="tablist"></div>
+    <div class="page">
+      <div class="page-head">
+        <h2 id="book-title"></h2>
+        <label class="shop"><span class="visually-hidden" data-t="shop"></span><input id="shop" maxlength="60" autocomplete="organization"></label>
+      </div>
+      <table class="ledger">
+        <thead>
+          <tr>
+            <th scope="col" class="c-date" data-t="col_date"></th>
+            <th scope="col" class="c-note" data-t="col_note"></th>
+            <th scope="col" class="c-money" data-t="col_in"></th>
+            <th scope="col" class="c-money" data-t="col_out"></th>
+            <th scope="col" class="c-money c-balance" data-t="col_balance"></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+        <tfoot id="totals"></tfoot>
+      </table>
+      <div class="under">
+        <section class="note" aria-labelledby="note-title">
+          <h3 id="note-title" data-t="note_title"></h3>
+          <div id="note" aria-live="polite"></div>
+          <button type="button" id="write-note" data-t="note_write"></button>
+        </section>
+        <section class="spent" aria-labelledby="spent-title">
+          <h3 id="spent-title" data-t="spent_title"></h3>
+          <ul id="spent"></ul>
+        </section>
+        <section class="ask" aria-labelledby="ask-title">
+          <h3 id="ask-title" data-t="ask_title"></h3>
+          <form id="ask-form" novalidate>
+            <label class="visually-hidden" for="question" data-t="ask_title"></label>
+            <input id="question" maxlength="300">
+            <button type="submit" data-t="ask"></button>
+          </form>
+          <div class="ask-examples" id="ask-examples"></div>
+          <div class="answer" id="answer" aria-live="polite"></div>
+        </section>
+      </div>
+      <div class="page-foot">
+        <button type="button" id="print" data-t="print"></button>
+        <button type="button" id="export" data-t="export"></button>
+        <button type="button" id="clear" data-t="clear_example"></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="check" aria-labelledby="check-title">
+  <form method="dialog" id="check-form" novalidate>
+    <div class="check-photo" id="check-photo"></div>
+    <div class="check-body">
+      <h2 id="check-title" tabindex="-1" autofocus></h2>
+      <div id="check-list"></div>
+      <div class="check-foot">
+        <p class="source" id="check-source"></p>
+        <p class="blocked" id="check-blocked" role="alert"></p>
+        <button type="button" id="discard" data-t="discard"></button>
+        <button type="submit" class="primary" id="save"></button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="detail" aria-labelledby="detail-title">
+  <div class="detail-photo" id="detail-photo"></div>
+  <div class="check-body">
+    <h2 id="detail-title" tabindex="-1" autofocus></h2>
+    <div id="detail-body"></div>
+    <div class="check-foot">
+      <button type="button" id="delete" class="danger" data-t="delete"></button>
+      <button type="button" id="close-detail" class="primary" data-t="close"></button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
