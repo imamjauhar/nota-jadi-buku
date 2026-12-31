@@ -144,6 +144,7 @@ function readingForm(reading) {
   const changed = reading.settled.changed ?? [];
   const accepted = new Set();
   tx.date = reading.settled.date;
+  const totalAsRead = reading.settled.total;
   const dateWasMissing = reading.settled.issues.some((i) => i.code === "date_missing");
   let paymentTouched = false;
   let dateTouched = false;
@@ -247,6 +248,7 @@ function readingForm(reading) {
     checks.replaceChildren(
       ...changed.map((c) => h("li", { class: "ok" }, t("changed")(c.what, rupiah(c.from), rupiah(c.to)))),
       ...(open.length || issues.some((i) => i.level !== "note") ? [] : [h("li", { class: "ok" }, t(state.pending.message ? "fine_message" : "fine"))]),
+      ...(state.pending.photo && totalAsRead != null && s.total != null && s.total !== totalAsRead ? [h("li", { class: "minor" }, t("booked_as")(rupiah(totalAsRead), rupiah(s.total)))] : []),
       ...issues.map((i) => {
         const isOpen = open.includes(i);
         const words = t("checks")[i.code]({ ...i, confirmed: i.code === "sum_mismatch" && confirmed }, rupiah);

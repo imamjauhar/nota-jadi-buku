@@ -48,17 +48,20 @@ flowchart TD
     O --> B[Line in the cash book]
 ```
 
-**The closer look.** When the numbers disagree, the browser cuts the photo into enlarged, overlapping strips, and the server sends them with a sentence such as *"Benang jahit": 3 times 18.500 is 55.500, but the amount you copied is 85.500.* The model is told to read again and never to change a number just to make the sum fit.
+**The first look is a plain copy.** Copying needs no reasoning, so Nemotron's reasoning is switched off for it. That keeps the wait and the cost low.
+
+**The closer look.** When the numbers disagree, the browser cuts the photo into enlarged, overlapping strips. This time Nemotron reasons before it answers, and the server sends the strips with a sentence such as *"Benang jahit": 3 times 18.500 is 55.500, but the amount you copied is 85.500.* The model is told to read again and never to change a number just to make the sum fit.
 
 **When the paper is wrong.** Shops add up by hand, and sometimes they get it wrong. If two readings give the same numbers and they still don't add up, the app says so and the owner decides. Three of the sample slips have such a mistake.
 
 **The note under the month.** The model gets the month's facts and writes sentences with names in curly braces: `Uang masuk {income} dan keluar {expense}`. A draft with a digit, a number word or an unknown fact is refused.
 
-**Questions.** "Ongkir bulan ini berapa?" becomes `{measure: "sum", direction: "out", categories: ["shipping"], from: "2026-12-01", …}`, which runs in the browser. The entries behind the answer light up in the book.
+**Questions.** "Ongkir bulan ini berapa?" becomes `{measure: "sum", direction: "out", categories: ["shipping"], from: "2026-12-01", …}`, which runs in the browser. "This month" is the month on the open page. The entries behind the answer light up in the book.
 
 ## Nebius
 
-- **Token Factory** serves `nvidia/Nemotron-3.5-Super-VL` for all four jobs: reading, the closer look, the note and the questions. The calls go straight to `https://api.tokenfactory.nebius.com/v1/chat/completions` with `response_format: json_schema` (strict). If an endpoint refuses the schema, the same request goes out in JSON mode, and the answer is checked against the schema either way. See [`lib/nebius.js`](lib/nebius.js), the only file that talks to Nebius.
+- **Token Factory** serves `nvidia/Nemotron-3.5-Super-VL` for all four jobs: reading, the closer look, the note and the questions. The calls go straight to `https://api.tokenfactory.nebius.com/v1/chat/completions` with `response_format: json_schema` (strict). If an endpoint refuses the schema, the same request goes out in JSON mode, and the answer is checked against the schema either way. `chat_template_kwargs.enable_thinking` turns reasoning on for the closer look only; `NEBIUS_THINK` changes which jobs reason. See [`lib/nebius.js`](lib/nebius.js), the only file that talks to Nebius.
+- A public demo runs on one key, so the server limits each visitor (`REQUESTS_PER_10_MIN`) and itself (`REQUESTS_PER_DAY`).
 - The app is one small container without runtime dependencies, so it runs on **Nebius AI Cloud** as it is.
 
 ## Indonesian money, as people write it
@@ -77,9 +80,15 @@ npm install       # once, for the image tool used by the next line
 npm run eval      # reads all 50 sample papers with the real model
 ```
 
+[`tools/evaluate-in-browser.js`](tools/evaluate-in-browser.js) runs the same test from a browser through a running copy of the app, so the key can stay on the server.
+
 `npm run eval` compares every total, line, date and direction with [`answers.json`](public/samples/answers.json), before and after the closer look, and writes the table to `results/latest.md`. The figure to watch is *wrong total and not flagged*.
 
 The 50 papers (till receipts, handwritten slips, transfer proofs, marketplace payouts, e-wallet payments and handwritten day lists) are drawn by [`tools/make_samples.py`](tools/make_samples.py) and then bent, creased, shaded and blurred like phone photos. Every shop, person, bank and marketplace on them is made up.
+
+## The demo video
+
+[`tools/film/film.py`](tools/film/film.py) films the video: it drives the app in Chrome, speaks the narration with [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) and joins the two. The answers in it come from the model, and the waiting is shortened.
 
 ## Limits
 
