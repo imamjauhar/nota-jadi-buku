@@ -33,6 +33,8 @@ docker build -t nota-jadi-buku .
 docker run -p 8080:8080 -e NEBIUS_API_KEY=... nota-jadi-buku
 ```
 
+It also runs on hosts without a server, such as Vercel: [`api/[route].js`](api/%5Broute%5D.js) hands each request to the same code, and `vercel.json` has the settings.
+
 ## What happens to a photo
 
 ```mermaid

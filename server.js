@@ -100,6 +100,8 @@ const routes = {
 const WINDOW = 10 * 60 * 1000;
 const LIMIT = Number(process.env.REQUESTS_PER_10_MIN ?? 40);
 const DAILY = Number(process.env.REQUESTS_PER_DAY ?? 2000);
+// Behind a proxy the visitor's address is in a header. Vercel always sets it itself.
+const PROXY = process.env.TRUST_PROXY === "1" || Boolean(process.env.VERCEL);
 const seen = new Map();
 const today = { day: "", count: 0 };
 
@@ -111,7 +113,7 @@ function budgetLeft() {
 }
 
 function allowed(req) {
-  const proxy = process.env.TRUST_PROXY === "1" ? req.headers["x-forwarded-for"]?.split(",")[0].trim() : null;
+  const proxy = PROXY ? req.headers["x-forwarded-for"]?.split(",")[0].trim() : null;
   const who = proxy || req.socket.remoteAddress || "?";
   const now = Date.now();
   const recent = (seen.get(who) ?? []).filter((t) => now - t < WINDOW);
@@ -138,29 +140,31 @@ async function file(pathname, res) {
   }
 }
 
-export function createApp() {
-  return createServer(async (req, res) => {
-    try {
-      const { pathname } = new URL(req.url, "http://app.local");
-      if (pathname === "/api/status") return send(res, 200, { ready: Boolean(config().key), model: config().model });
-      const route = pathname.startsWith("/api/") ? routes[pathname.slice(5)] : null;
-      if (route) {
-        if (req.method !== "POST") return send(res, 405, { error: "method" }, { allow: "POST" });
-        if (!config().key) throw new ModelError("no_key", "NEBIUS_API_KEY is not set", 503);
-        if (!allowed(req)) throw new ModelError("too_many", "Too many requests, try again in a few minutes", 429);
-        if (!budgetLeft()) throw new ModelError("day_full", "This demo has reached its limit for today", 429);
-        return send(res, 200, await route(await body(req)));
-      }
-      if (pathname.startsWith("/api/")) return send(res, 404, { error: "not_found" });
-      if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, { error: "method" }, { allow: "GET" });
-      return await file(pathname, res);
-    } catch (error) {
-      if (error instanceof ModelError) return send(res, error.status, { error: error.code, message: error.message });
-      console.error(error.message);
-      return send(res, 500, { error: "server" });
+/** Answers one request. The server below uses it, and so does the function in api/ for hosts without a server. */
+export async function handle(req, res) {
+  try {
+    const { pathname } = new URL(req.url, "http://app.local");
+    if (pathname === "/api/status") return send(res, 200, { ready: Boolean(config().key), model: config().model });
+    const route = pathname.startsWith("/api/") ? routes[pathname.slice(5)] : null;
+    if (route) {
+      if (req.method !== "POST") return send(res, 405, { error: "method" }, { allow: "POST" });
+      if (!allowed(req)) throw new ModelError("too_many", "Too many requests, try again in a few minutes", 429);
+      const input = await body(req);
+      if (!config().key) throw new ModelError("no_key", "NEBIUS_API_KEY is not set", 503);
+      if (!budgetLeft()) throw new ModelError("day_full", "This demo has reached its limit for today", 429);
+      return send(res, 200, await route(input));
     }
-  });
+    if (pathname.startsWith("/api/")) return send(res, 404, { error: "not_found" });
+    if (req.method !== "GET" && req.method !== "HEAD") return send(res, 405, { error: "method" }, { allow: "GET" });
+    return await file(pathname, res);
+  } catch (error) {
+    if (error instanceof ModelError) return send(res, error.status, { error: error.code, message: error.message });
+    console.error(error.message);
+    return send(res, 500, { error: "server" });
+  }
 }
+
+export const createApp = () => createServer(handle);
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT ?? 8080);
