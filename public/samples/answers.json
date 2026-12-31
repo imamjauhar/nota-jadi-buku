@@ -1,0 +1,1830 @@
+{
+ "shop": "Lintang Kaos",
+ "today": "2026-12-31",
+ "papers": {
+  "struk-01.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Kain Melati",
+     "date": "2026-12-30",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "Rib leher",
+       "qty_text": "2,5 kg",
+       "unit_price_text": "112.000",
+       "amount_text": "280.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "280.000",
+     "paid_text": "300.000",
+     "change_text": "20.000",
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-02.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "UD Benang Sembilan",
+     "date": "2026-12-23",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Benang jahit 5000 yd",
+       "qty_text": "3 pcs",
+       "unit_price_text": "18.500",
+       "amount_text": "55.500",
+       "category": "stock"
+      },
+      {
+       "name": "Jarum mesin DB",
+       "qty_text": "6 set",
+       "unit_price_text": "12.000",
+       "amount_text": "72.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Diskon",
+       "amount_text": "-6.500"
+      }
+     ],
+     "total_text": "Rp 121.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-03.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Plastik Anugerah",
+     "date": "2026-12-16",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Polymailer 25x35",
+       "qty_text": "2 pak",
+       "unit_price_text": "38.000",
+       "amount_text": "76.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Plastik OPP 30x40",
+       "qty_text": "10 pak",
+       "unit_price_text": "27.000",
+       "amount_text": "270.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Lakban bening",
+       "qty_text": "10 pcs",
+       "unit_price_text": "9.500",
+       "amount_text": "95.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "441.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-04.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Percetakan Titik Temu",
+     "date": "2026-12-09",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "Hang tag 5x9",
+       "qty_text": "200 pcs",
+       "unit_price_text": "450",
+       "amount_text": "90.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Stiker label A3",
+       "qty_text": "3 lbr",
+       "unit_price_text": "14.000",
+       "amount_text": "42.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Kartu ucapan",
+       "qty_text": "100 pcs",
+       "unit_price_text": "600",
+       "amount_text": "60.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 192.000",
+     "paid_text": "200.000",
+     "change_text": "8.000",
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-05.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sablon Pak Darto",
+     "date": "2026-12-02",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Film sablon A3",
+       "qty_text": "5 lbr",
+       "unit_price_text": "22.000",
+       "amount_text": "110.000",
+       "category": "stock"
+      },
+      {
+       "name": "Sablon plastisol 2 warna",
+       "qty_text": "2 pcs",
+       "unit_price_text": "17.000",
+       "amount_text": "34.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "144.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-06.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Alat Tulis Pena",
+     "date": "2026-11-25",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Buku nota",
+       "qty_text": "10 pcs",
+       "unit_price_text": "6.500",
+       "amount_text": "65.000",
+       "category": "equipment"
+      },
+      {
+       "name": "Spidol",
+       "qty_text": "5 pcs",
+       "unit_price_text": "9.000",
+       "amount_text": "45.000",
+       "category": "equipment"
+      },
+      {
+       "name": "Bolpoin",
+       "qty_text": "1 lusin",
+       "unit_price_text": "24.000",
+       "amount_text": "24.000",
+       "category": "equipment"
+      },
+      {
+       "name": "Kertas HVS A4",
+       "qty_text": "4 rim",
+       "unit_price_text": "54.000",
+       "amount_text": "216.000",
+       "category": "equipment"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Diskon",
+       "amount_text": "-17.500"
+      }
+     ],
+     "total_text": "Rp 332.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-07.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sinar Listrik",
+     "date": "2026-11-18",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "Lampu LED 12 W",
+       "qty_text": "3 pcs",
+       "unit_price_text": "32.500",
+       "amount_text": "97.500",
+       "category": "equipment"
+      },
+      {
+       "name": "Stop kontak",
+       "qty_text": "3 pcs",
+       "unit_price_text": "21.500",
+       "amount_text": "64.500",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "162.000",
+     "paid_text": "200.000",
+     "change_text": "38.000",
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-08.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Kain Melati",
+     "date": "2026-11-11",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Rib leher",
+       "qty_text": "5 kg",
+       "unit_price_text": "112.000",
+       "amount_text": "560.000",
+       "category": "stock"
+      },
+      {
+       "name": "Katun combed 30s hitam",
+       "qty_text": "2,5 kg",
+       "unit_price_text": "104.000",
+       "amount_text": "260.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 820.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-09.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "UD Benang Sembilan",
+     "date": "2026-11-04",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Jarum mesin DB",
+       "qty_text": "1 set",
+       "unit_price_text": "12.000",
+       "amount_text": "12.000",
+       "category": "stock"
+      },
+      {
+       "name": "Benang jahit 5000 yd",
+       "qty_text": "6 pcs",
+       "unit_price_text": "18.500",
+       "amount_text": "111.000",
+       "category": "stock"
+      },
+      {
+       "name": "Karet elastik 2 cm",
+       "qty_text": "2,5 m",
+       "unit_price_text": "2.500",
+       "amount_text": "6.250",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "129.250",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-10.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Plastik Anugerah",
+     "date": "2026-12-25",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "Plastik OPP 30x40",
+       "qty_text": "3 pak",
+       "unit_price_text": "27.000",
+       "amount_text": "81.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Lakban bening",
+       "qty_text": "4 pcs",
+       "unit_price_text": "9.500",
+       "amount_text": "38.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Polymailer 25x35",
+       "qty_text": "1 pak",
+       "unit_price_text": "38.000",
+       "amount_text": "38.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Kardus kecil",
+       "qty_text": "1 pcs",
+       "unit_price_text": "3.200",
+       "amount_text": "3.200",
+       "category": "packaging"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Diskon",
+       "amount_text": "-8.000"
+      }
+     ],
+     "total_text": "Rp 152.200",
+     "paid_text": "200.000",
+     "change_text": "47.800",
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-11.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Percetakan Titik Temu",
+     "date": "2026-12-18",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Hang tag 5x9",
+       "qty_text": "50 pcs",
+       "unit_price_text": "450",
+       "amount_text": "22.500",
+       "category": "packaging"
+      },
+      {
+       "name": "Stiker label A3",
+       "qty_text": "1 lbr",
+       "unit_price_text": "14.000",
+       "amount_text": "14.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Banner 2x1 m",
+       "qty_text": "4 pcs",
+       "unit_price_text": "56.000",
+       "amount_text": "224.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Kartu ucapan",
+       "qty_text": "50 pcs",
+       "unit_price_text": "600",
+       "amount_text": "30.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "290.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-12.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sablon Pak Darto",
+     "date": "2026-12-11",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Sablon DTF A4",
+       "qty_text": "4 pcs",
+       "unit_price_text": "13.500",
+       "amount_text": "54.000",
+       "category": "stock"
+      },
+      {
+       "name": "Sablon plastisol 2 warna",
+       "qty_text": "3 pcs",
+       "unit_price_text": "17.000",
+       "amount_text": "51.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 105.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-13.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Alat Tulis Pena",
+     "date": "2026-12-04",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "Buku nota",
+       "qty_text": "3 pcs",
+       "unit_price_text": "6.500",
+       "amount_text": "19.500",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "19.500",
+     "paid_text": "50.000",
+     "change_text": "30.500",
+     "unreadable": []
+    }
+   ]
+  },
+  "struk-14.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sinar Listrik",
+     "date": "2026-11-27",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Stop kontak",
+       "qty_text": "5 pcs",
+       "unit_price_text": "21.500",
+       "amount_text": "107.500",
+       "category": "equipment"
+      },
+      {
+       "name": "Lampu LED 12 W",
+       "qty_text": "3 pcs",
+       "unit_price_text": "32.500",
+       "amount_text": "97.500",
+       "category": "equipment"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Diskon",
+       "amount_text": "-10.000"
+      }
+     ],
+     "total_text": "Rp 195.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-01.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "UD Benang Sembilan",
+     "date": "2026-12-09",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Karet elastik 2 cm",
+       "qty_text": "2,5 m",
+       "unit_price_text": "2.500",
+       "amount_text": "6.250,-",
+       "category": "stock"
+      },
+      {
+       "name": "Benang obras",
+       "qty_text": "2 pcs",
+       "unit_price_text": "14.000",
+       "amount_text": "28.000,-",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "34.250,-",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-02.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Percetakan Titik Temu",
+     "date": "2026-12-02",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Stiker label A3",
+       "qty_text": "6 lbr",
+       "unit_price_text": "14.000",
+       "amount_text": "84.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Banner 2x1 m",
+       "qty_text": "6 pcs",
+       "unit_price_text": "56.000",
+       "amount_text": "336.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Kartu ucapan",
+       "qty_text": "250 pcs",
+       "unit_price_text": "600",
+       "amount_text": "150.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Hang tag 5x9",
+       "qty_text": "100 pcs",
+       "unit_price_text": "450",
+       "amount_text": "45.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "615.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-03.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Alat Tulis Pena",
+     "date": "2026-11-25",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Spidol",
+       "qty_text": "10 pcs",
+       "unit_price_text": "9.000",
+       "amount_text": "90.000",
+       "category": "equipment"
+      },
+      {
+       "name": "Buku nota",
+       "qty_text": "2 pcs",
+       "unit_price_text": "6.500",
+       "amount_text": "13.000",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "113.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ],
+   "paper_sum_is_wrong": true,
+   "lines_add_up_to": 103000
+  },
+  "nota-04.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Kain Melati",
+     "date": "2026-11-18",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Katun combed 30s hitam",
+       "qty_text": "7,5 kg",
+       "unit_price_text": "104.000",
+       "amount_text": "780.000,-",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "780.000,-",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-05.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Plastik Anugerah",
+     "date": "2026-11-11",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Plastik OPP 30x40",
+       "qty_text": "3 pak",
+       "unit_price_text": "27.000",
+       "amount_text": "81.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Polymailer 25x35",
+       "qty_text": "5 pak",
+       "unit_price_text": "38.000",
+       "amount_text": "190.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Lakban bening",
+       "qty_text": "2 pcs",
+       "unit_price_text": "9.500",
+       "amount_text": "19.000",
+       "category": "packaging"
+      },
+      {
+       "name": "Kardus kecil",
+       "qty_text": "2 pcs",
+       "unit_price_text": "3.200",
+       "amount_text": "6.400",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "296.400",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-06.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sablon Pak Darto",
+     "date": "2026-11-04",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Sablon DTF A4",
+       "qty_text": "6 pcs",
+       "unit_price_text": "13.500",
+       "amount_text": "81.000",
+       "category": "stock"
+      },
+      {
+       "name": "Film sablon A3",
+       "qty_text": "2 lbr",
+       "unit_price_text": "22.000",
+       "amount_text": "44.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "125.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-07.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sinar Listrik",
+     "date": "2026-12-25",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Stop kontak",
+       "qty_text": "5 pcs",
+       "unit_price_text": "21.500",
+       "amount_text": "107.500,-",
+       "category": "equipment"
+      },
+      {
+       "name": "Kabel roll 5 m",
+       "qty_text": "5 pcs",
+       "unit_price_text": "68.000",
+       "amount_text": "340.000,-",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "447.500,-",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-08.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "UD Benang Sembilan",
+     "date": "2026-12-18",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Benang jahit 5000 yd",
+       "qty_text": "2 pcs",
+       "unit_price_text": "18.500",
+       "amount_text": "37.000",
+       "category": "stock"
+      },
+      {
+       "name": "Benang obras",
+       "qty_text": "2 pcs",
+       "unit_price_text": "14.000",
+       "amount_text": "28.000",
+       "category": "stock"
+      },
+      {
+       "name": "Karet elastik 2 cm",
+       "qty_text": "7,5 m",
+       "unit_price_text": "2.500",
+       "amount_text": "18.750",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "82.750",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ],
+   "paper_sum_is_wrong": true,
+   "lines_add_up_to": 83750
+  },
+  "nota-09.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Percetakan Titik Temu",
+     "date": "2026-12-11",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Kartu ucapan",
+       "qty_text": "200 pcs",
+       "unit_price_text": "600",
+       "amount_text": "120.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "120.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-10.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Alat Tulis Pena",
+     "date": "2026-12-04",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Bolpoin",
+       "qty_text": "3 lusin",
+       "unit_price_text": "24.000",
+       "amount_text": "72.000,-",
+       "category": "equipment"
+      },
+      {
+       "name": "Kertas HVS A4",
+       "qty_text": "1 rim",
+       "unit_price_text": "54.000",
+       "amount_text": "54.000,-",
+       "category": "equipment"
+      },
+      {
+       "name": "Spidol",
+       "qty_text": "5 pcs",
+       "unit_price_text": "9.000",
+       "amount_text": "45.000,-",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "171.000,-",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-11.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Toko Kain Melati",
+     "date": "2026-11-27",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Rib leher",
+       "qty_text": "2,5 kg",
+       "unit_price_text": "112.000",
+       "amount_text": "280.000",
+       "category": "stock"
+      },
+      {
+       "name": "Kain fleece",
+       "qty_text": "2 kg",
+       "unit_price_text": "87.500",
+       "amount_text": "175.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "455.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-12.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Plastik Anugerah",
+     "date": "2026-11-20",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Lakban bening",
+       "qty_text": "5 pcs",
+       "unit_price_text": "9.500",
+       "amount_text": "47.500",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "56.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ],
+   "paper_sum_is_wrong": true,
+   "lines_add_up_to": 47500
+  },
+  "nota-13.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sablon Pak Darto",
+     "date": "2026-11-13",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Film sablon A3",
+       "qty_text": "10 lbr",
+       "unit_price_text": "22.000",
+       "amount_text": "220.000,-",
+       "category": "stock"
+      },
+      {
+       "name": "Sablon plastisol 2 warna",
+       "qty_text": "10 pcs",
+       "unit_price_text": "17.000",
+       "amount_text": "170.000,-",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "390.000,-",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "nota-14.jpg": {
+   "transactions": [
+    {
+     "kind": "receipt",
+     "direction": "out",
+     "party": "Sinar Listrik",
+     "date": "2026-11-06",
+     "payment": "unclear",
+     "lines": [
+      {
+       "name": "Lampu LED 12 W",
+       "qty_text": "5 pcs",
+       "unit_price_text": "32.500",
+       "amount_text": "162.500",
+       "category": "equipment"
+      },
+      {
+       "name": "Kabel roll 5 m",
+       "qty_text": "5 pcs",
+       "unit_price_text": "68.000",
+       "amount_text": "340.000",
+       "category": "equipment"
+      }
+     ],
+     "extras": [],
+     "total_text": "502.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-01.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Toko Kain Melati",
+     "date": "2026-12-25",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "DP sablon",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp187.500",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp187.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-02.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "in",
+     "party": "Bagas Pratama",
+     "date": "2026-12-18",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Kaos 3 pcs",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp450.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp450.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-03.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Plastik Anugerah",
+     "date": "2026-12-11",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Pelunasan bahan",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp675.000",
+       "category": "packaging"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "fee",
+       "label": "Biaya admin",
+       "amount_text": "Rp2.500"
+      }
+     ],
+     "total_text": "Rp677.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-04.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "in",
+     "party": "Yusuf Hidayat",
+     "date": "2026-12-04",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Order hoodie",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp245.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp245.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-05.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Sablon Pak Darto",
+     "date": "2026-11-27",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Pelunasan bahan",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp245.000",
+       "category": "stock"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp245.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-06.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "in",
+     "party": "Galih Saputra",
+     "date": "2026-11-20",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Kaos 3 pcs",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp150.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp150.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-07.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Sinar Listrik",
+     "date": "2026-11-13",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "DP sablon",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp187.500",
+       "category": "stock"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "fee",
+       "label": "Biaya admin",
+       "amount_text": "Rp2.500"
+      }
+     ],
+     "total_text": "Rp190.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "transfer-08.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "in",
+     "party": "Wahyu Nugroho",
+     "date": "2026-11-06",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "Kaos 3 pcs",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp1.840.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp1.840.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-01.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-11-13",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Totebag kanvas",
+       "qty_text": "1",
+       "unit_price_text": null,
+       "amount_text": "Rp48.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp3.120"
+      }
+     ],
+     "total_text": "Rp44.880",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-02.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-11-06",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Totebag kanvas",
+       "qty_text": "3",
+       "unit_price_text": null,
+       "amount_text": "Rp144.000",
+       "category": "sales"
+      },
+      {
+       "name": "Hoodie abu XL",
+       "qty_text": "3",
+       "unit_price_text": null,
+       "amount_text": "Rp555.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "shipping",
+       "label": "Ongkir dibayar pembeli",
+       "amount_text": "Rp12.000"
+      },
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp45.435"
+      }
+     ],
+     "total_text": "Rp665.565",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-03.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-12-27",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Kaos anak 6 th",
+       "qty_text": "1",
+       "unit_price_text": null,
+       "amount_text": "Rp55.000",
+       "category": "sales"
+      },
+      {
+       "name": "Kaos polos hitam L",
+       "qty_text": "2",
+       "unit_price_text": null,
+       "amount_text": "Rp150.000",
+       "category": "sales"
+      },
+      {
+       "name": "Totebag kanvas",
+       "qty_text": "3",
+       "unit_price_text": null,
+       "amount_text": "Rp144.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "shipping",
+       "label": "Ongkir dibayar pembeli",
+       "amount_text": "Rp18.000"
+      },
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp22.685"
+      }
+     ],
+     "total_text": "Rp344.315",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-04.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-12-20",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Kaos sablon custom",
+       "qty_text": "1",
+       "unit_price_text": null,
+       "amount_text": "Rp95.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp6.175"
+      }
+     ],
+     "total_text": "Rp88.825",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-05.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-12-13",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Kaos anak 6 th",
+       "qty_text": "1",
+       "unit_price_text": null,
+       "amount_text": "Rp55.000",
+       "category": "sales"
+      },
+      {
+       "name": "Kaos sablon custom",
+       "qty_text": "2",
+       "unit_price_text": null,
+       "amount_text": "Rp190.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "shipping",
+       "label": "Ongkir dibayar pembeli",
+       "amount_text": "Rp12.000"
+      },
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp15.925"
+      }
+     ],
+     "total_text": "Rp241.075",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "pasar-06.jpg": {
+   "transactions": [
+    {
+     "kind": "marketplace",
+     "direction": "in",
+     "party": "Pasar Contoh",
+     "date": "2026-12-06",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Kaos sablon custom",
+       "qty_text": "1",
+       "unit_price_text": null,
+       "amount_text": "Rp95.000",
+       "category": "sales"
+      },
+      {
+       "name": "Kaos anak 6 th",
+       "qty_text": "2",
+       "unit_price_text": null,
+       "amount_text": "Rp110.000",
+       "category": "sales"
+      },
+      {
+       "name": "Totebag kanvas",
+       "qty_text": "3",
+       "unit_price_text": null,
+       "amount_text": "Rp144.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [
+      {
+       "kind": "shipping",
+       "label": "Ongkir dibayar pembeli",
+       "amount_text": "Rp18.000"
+      },
+      {
+       "kind": "discount",
+       "label": "Biaya layanan 6,5%",
+       "amount_text": "-Rp22.685"
+      }
+     ],
+     "total_text": "Rp344.315",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "dompet-01.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Agen Listrik Contoh",
+     "date": "2026-11-29",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Token listrik 53 kWh",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp 102.500",
+       "category": "utilities"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 102.500",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "dompet-02.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Pulsa Contoh",
+     "date": "2026-11-22",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Paket data 25 GB",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp 98.000",
+       "category": "utilities"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 98.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "dompet-03.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Iklan Contoh",
+     "date": "2026-11-15",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Iklan 7 hari",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp 350.000",
+       "category": "ads"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 350.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "dompet-04.jpg": {
+   "transactions": [
+    {
+     "kind": "transfer_proof",
+     "direction": "out",
+     "party": "Ekspedisi Laju",
+     "date": "2026-11-08",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "Kirim paket 2 kg",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "Rp 23.000",
+       "category": "shipping"
+      }
+     ],
+     "extras": [],
+     "total_text": "Rp 23.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "harian-01.jpg": {
+   "transactions": [
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-26",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "3 kaos hitam",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "225rb",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "225rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-26",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "1 hoodie",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "185rb",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "185rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "out",
+     "party": null,
+     "date": "2026-12-26",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "beli lakban 2",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "19rb",
+       "category": "packaging"
+      }
+     ],
+     "extras": [],
+     "total_text": "19rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "harian-02.jpg": {
+   "transactions": [
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-20",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "kaos custom 4",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "380.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "380.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-20",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "totebag 2",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "96.000",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "96.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "out",
+     "party": null,
+     "date": "2026-12-20",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "ongkir 3 paket",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "41.000",
+       "category": "shipping"
+      }
+     ],
+     "extras": [],
+     "total_text": "41.000",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "harian-03.jpg": {
+   "transactions": [
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-12",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "jual kaos anak 5",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "275 rb",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "275 rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "out",
+     "party": null,
+     "date": "2026-12-12",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "bensin",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "30 rb",
+       "category": "other_out"
+      }
+     ],
+     "extras": [],
+     "total_text": "30 rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  },
+  "harian-04.jpg": {
+   "transactions": [
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-04",
+     "payment": "bank",
+     "lines": [
+      {
+       "name": "hoodie 2",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "370rb",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "370rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "in",
+     "party": null,
+     "date": "2026-12-04",
+     "payment": "ewallet",
+     "lines": [
+      {
+       "name": "kaos 1",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "75rb",
+       "category": "sales"
+      }
+     ],
+     "extras": [],
+     "total_text": "75rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "out",
+     "party": null,
+     "date": "2026-12-04",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "upah jahit Mbak Sri",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "150rb",
+       "category": "wages"
+      }
+     ],
+     "extras": [],
+     "total_text": "150rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    },
+    {
+     "kind": "handwritten_note",
+     "direction": "out",
+     "party": null,
+     "date": "2026-12-04",
+     "payment": "cash",
+     "lines": [
+      {
+       "name": "makan siang",
+       "qty_text": null,
+       "unit_price_text": null,
+       "amount_text": "28rb",
+       "category": "personal"
+      }
+     ],
+     "extras": [],
+     "total_text": "28rb",
+     "paid_text": null,
+     "change_text": null,
+     "unreadable": []
+    }
+   ]
+  }
+ }
+}
