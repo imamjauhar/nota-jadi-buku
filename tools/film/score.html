@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Test</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .page { position: absolute; left: 60px; right: 60px; top: 44px; bottom: 44px; background: #fff; border-left: 22px solid var(--spine); padding: 30px 38px; }
+  h2 { font-size: 38px; }
+  p.sub { font-size: 18px; color: var(--soft); margin: 6px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 22px; }
+  th { text-align: right; font-size: 17px; padding: 8px 0; border-bottom: 2.5px solid var(--ink); }
+  th:first-child, td:first-child { text-align: left; }
+  td { text-align: right; padding: 11px 0; border-bottom: 1.5px solid var(--rule); }
+  td:last-child { font-weight: 700; }
+  .big { margin-top: 20px; padding: 14px 18px; background: var(--mark); font-size: 23px; display: flex; justify-content: space-between; }
+  .big b { font-weight: 800; }
+</style>
+<div class="page"><h2>Fifty test papers</h2><p class="sub">Drawn, then bent, creased, shaded and blurred. Every number is compared with an answer key.</p>
+<table><thead><tr><th></th><th style="width:230px">First look</th><th style="width:270px">After the closer look</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="big"><span>Wrong total, and no warning</span><b id="silent"></b></div></div>
+<script>
+  window.fill = ({ rows, silent }) => {
+    document.getElementById("rows").replaceChildren(...rows.map((r) => {
+      const tr = document.createElement("tr");
+      for (const c of r) tr.append(Object.assign(document.createElement("td"), { textContent: c }));
+      return tr;
+    }));
+    document.getElementById("silent").textContent = silent;
+  };
+</script>
+</html>

@@ -1,0 +1,12 @@
+/* The pages between the app scenes, in the app's own colours and type. Drawn at 1280 × 648. */
+@font-face {
+  font-family: Archivo;
+  src: url("../../public/fonts/archivo-latin-wdth-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+}
+:root { --desk: #d2dde7; --ink: #1c2b6e; --soft: #4d5985; --red: #b81c2a; --spine: #a41d2b; --slip: #f8cbd6; --rule: #bfd5e7; --mark: #fbe991; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 648px; overflow: hidden; }
+body { background: var(--desk); color: var(--ink); font: 400 20px/1.4 Archivo, sans-serif; font-variant-numeric: tabular-nums; }
+h1, h2 { font-weight: 800; font-stretch: 78%; line-height: 1.05; letter-spacing: -0.005em; }

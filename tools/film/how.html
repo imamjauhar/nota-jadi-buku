@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>How</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .page { position: absolute; left: 60px; right: 60px; top: 44px; bottom: 44px; background: #fff; border-left: 22px solid var(--spine); padding: 30px 38px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; padding: 0 0 12px; border-bottom: 2.5px solid var(--ink); vertical-align: bottom; }
+  th h2 { font-size: 38px; }
+  th p { font-size: 18px; font-weight: 400; color: var(--soft); margin-top: 5px; }
+  td { padding: 14px 24px 14px 0; border-bottom: 1.5px solid var(--rule); font-size: 21px; line-height: 1.32; vertical-align: top; }
+  th + th, td + td { padding-left: 26px; border-left: 1.5px solid var(--rule); }
+  th { width: 41%; } th:first-child { width: 18%; }
+  td:first-child { font-weight: 700; }
+  tbody tr { opacity: 0; }
+</style>
+<div class="page"><table>
+  <thead><tr><th></th><th><h2>The model reads</h2><p>Nemotron 3.5 Super VL on Nebius Token Factory</p></th><th><h2>The code counts</h2><p>Plain JavaScript, no numbers from the model</p></th></tr></thead>
+  <tbody>
+    <tr id="r1"><td>First look</td><td>Copies the paper as text, without reasoning</td><td>Turns “45rb” into 45.000 and checks every sum</td></tr>
+    <tr id="r2"><td>Closer look</td><td>Reasons over enlarged strips and the exact mismatch</td><td>Compares both readings</td></tr>
+    <tr id="r3"><td>Monthly note</td><td>Chooses the sentences</td><td>Fills in every number</td></tr>
+    <tr id="r4"><td>Questions</td><td>Writes a small query</td><td>Runs it over the real entries</td></tr>
+  </tbody>
+</table></div>
+<script>window.show = (id, p) => { document.getElementById(id).style.opacity = p; };</script>
+</html>

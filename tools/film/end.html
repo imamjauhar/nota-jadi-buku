@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>End</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .slip { position: absolute; left: 60px; top: 64px; width: 1160px; height: 520px; background: var(--slip); padding: 56px 64px; }
+  h1 { font-size: 104px; }
+  p { font-size: 28px; margin-top: 14px; }
+  dl { position: absolute; left: 64px; right: 64px; bottom: 50px; display: grid; grid-template-columns: 130px 1fr; gap: 12px 0; font-size: 25px; border-top: 1.5px solid #d98fa1; padding-top: 26px; }
+  dt { color: var(--soft); } dd { font-weight: 700; }
+</style>
+<div class="slip"><h1>Nota Jadi Buku</h1><p>Receipts become books. The model reads, the code counts.</p>
+<dl><dt>Try it</dt><dd id="site"></dd><dt>Code</dt><dd id="repo"></dd><dt>Model</dt><dd>NVIDIA Nemotron 3.5 Super VL on Nebius Token Factory</dd></dl></div>
+<script>window.fill = ({ site, repo }) => { document.getElementById("site").textContent = site; document.getElementById("repo").textContent = repo; };</script>
+</html>

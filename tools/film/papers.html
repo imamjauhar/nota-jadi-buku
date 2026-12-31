@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Paper</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .card { position: absolute; opacity: 0; }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #c1 { left: 60px; top: 62px; width: 330px; height: 334px; }
+  #c2 { left: 414px; top: 46px; width: 274px; height: 316px; }
+  #c3 { left: 712px; top: 74px; width: 254px; height: 300px; }
+  #c4 { left: 990px; top: 122px; width: 230px; padding: 18px 18px 16px; background: var(--slip); font-size: 23px; line-height: 1.3; font-weight: 600; }
+  #c4 small { display: block; margin-top: 12px; font-size: 16px; font-weight: 400; color: var(--soft); }
+  #row { position: absolute; left: 60px; right: 60px; bottom: 58px; opacity: 0; background: #fff; border-left: 14px solid var(--spine); }
+  #row table { width: 100%; border-collapse: collapse; }
+  #row th, #row td { padding: 14px 18px; text-align: right; font-size: 21px; border-left: 1.5px solid var(--rule); width: 190px; }
+  #row th { font-size: 17px; border-bottom: 2px solid var(--ink); }
+  #row th:first-child, #row td:first-child { text-align: left; width: auto; border-left: 0; }
+  #row td { font-weight: 700; height: 60px; }
+  #row td:last-child { color: var(--red); font-size: 30px; line-height: 1; }
+</style>
+<div class="card" id="c1"><img src="../../public/samples/nota-02.jpg" alt=""></div>
+<div class="card" id="c2"><img src="../../public/samples/struk-02.jpg" alt=""></div>
+<div class="card" id="c3"><img src="../../public/samples/transfer-03.jpg" alt=""></div>
+<div class="card" id="c4">jual 3 kaos 225rb transfer<small>sold 3 shirts, 225 thousand, bank transfer</small></div>
+<div id="row"><table>
+  <tr><th>December</th><th>In</th><th>Out</th><th>Left over</th></tr>
+  <tr><td>What did the shop earn?</td><td></td><td></td><td>?</td></tr>
+</table></div>
+<script>
+  // Each part comes in when the narration names it. p runs from 0 to 1.
+  window.show = (id, p) => {
+    const e = 1 - (1 - p) ** 3;
+    const node = document.getElementById(id);
+    node.style.opacity = Math.min(1, p * 2.5);
+    node.style.transform = `translateY(${(1 - e) * -26}px)`;
+  };
+</script>
+</html>
