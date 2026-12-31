@@ -1,0 +1,19 @@
+{
+  "name": "nota-jadi-buku",
+  "version": "0.1.0",
+  "description": "Photos of receipts and one-line messages become a checked cash book, for small sellers in Indonesia.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "eval": "node --env-file-if-exists=.env tools/evaluate.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}
