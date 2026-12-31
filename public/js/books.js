@@ -67,6 +67,13 @@ export function previousMonth(month) {
   return m === 1 ? `${y - 1}-12` : `${y}-${String(m - 1).padStart(2, "0")}`;
 }
 
+/** The day a question is asked from: today, or the last day of the page when an older month is open. */
+export function dayOfPage(month, today) {
+  if (month >= monthOf(today)) return today;
+  const [y, m] = month.split("-").map(Number);
+  return `${month}-${new Date(Date.UTC(y, m, 0)).getUTCDate()}`;
+}
+
 export function totals(entries) {
   let income = 0;
   let expense = 0;

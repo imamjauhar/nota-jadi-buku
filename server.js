@@ -99,7 +99,17 @@ const routes = {
 
 const WINDOW = 10 * 60 * 1000;
 const LIMIT = Number(process.env.REQUESTS_PER_10_MIN ?? 40);
+const DAILY = Number(process.env.REQUESTS_PER_DAY ?? 2000);
 const seen = new Map();
+const today = { day: "", count: 0 };
+
+/** One key pays for every visitor, so the whole server stops at a daily limit. */
+function budgetLeft() {
+  const day = new Date().toISOString().slice(0, 10);
+  if (today.day !== day) Object.assign(today, { day, count: 0 });
+  return ++today.count <= DAILY;
+}
+
 function allowed(req) {
   const proxy = process.env.TRUST_PROXY === "1" ? req.headers["x-forwarded-for"]?.split(",")[0].trim() : null;
   const who = proxy || req.socket.remoteAddress || "?";
@@ -138,6 +148,7 @@ export function createApp() {
         if (req.method !== "POST") return send(res, 405, { error: "method" }, { allow: "POST" });
         if (!config().key) throw new ModelError("no_key", "NEBIUS_API_KEY is not set", 503);
         if (!allowed(req)) throw new ModelError("too_many", "Too many requests, try again in a few minutes", 429);
+        if (!budgetLeft()) throw new ModelError("day_full", "This demo has reached its limit for today", 429);
         return send(res, 200, await route(await body(req)));
       }
       if (pathname.startsWith("/api/")) return send(res, 404, { error: "not_found" });

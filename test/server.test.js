@@ -89,6 +89,28 @@ test("an endpoint that refuses the schema gets plain JSON mode", async () => {
   assert.deepEqual(asked.map((a) => a.body.response_format.type), ["json_schema", "json_object"]);
 });
 
+test("the first look copies without reasoning, the closer look reasons", async () => {
+  queue.push({ say: { transactions: [tx()] } }, { say: { transactions: [tx()] } });
+  await post("/api/read", { photo });
+  await post("/api/reread", { photo, transactions: [tx({ total_text: "36.000" })] });
+  assert.deepEqual(asked.map((a) => a.body.chat_template_kwargs.enable_thinking), [false, true]);
+  assert.deepEqual(asked.map((a) => a.body.temperature), [0, undefined]);
+});
+
+test("an endpoint without a reasoning switch still gets the schema", async () => {
+  queue.push({ status: 400, body: "unknown field chat_template_kwargs" }, { say: { transactions: [tx()] } });
+  assert.equal((await post("/api/read", { photo })).status, 200);
+  assert.equal(asked[1].body.chat_template_kwargs, undefined);
+  assert.equal(asked[1].body.response_format.type, "json_schema");
+});
+
+test("a request that keeps being refused is an error, not a loop", async () => {
+  queue.push({ status: 400, body: "no" }, { status: 400, body: "no thinking" }, { status: 400, body: "no" });
+  const r = await post("/api/read", { photo });
+  assert.equal(r.json.error, "bad_request");
+  assert.equal(asked.length, 3);
+});
+
 test("a malformed answer goes back once with the reason", async () => {
   queue.push({ say: "Sure! Here it is: {\"transactions\": [{}]}" }, { say: { transactions: [tx()] } });
   const r = await post("/api/read", { photo });

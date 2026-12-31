@@ -1,5 +1,5 @@
 import { plain, rupiah } from "./amounts.js";
-import { categoryTotals, findDuplicate, inOrder, monthFacts, monthOf, runQuery, signed, toEntry, totals } from "./books.js";
+import { categoryTotals, dayOfPage, findDuplicate, inOrder, monthFacts, monthOf, runQuery, signed, toEntry, totals } from "./books.js";
 import { CATEGORIES, choose, isoToday, needsSecondLook, settle } from "./checks.js";
 import { answerFor, exampleBook, exampleQuery, SHOWN } from "./demo.js";
 import { download, fileName, toCsv } from "./export.js";
@@ -495,13 +495,14 @@ async function ask(event) {
   $("answer").replaceChildren(h("p", {}, t("asking")));
   try {
     let query;
+    const today = dayOfPage(state.month, state.today); // "this month" is the month on the open page
     if (state.ready) {
       const parties = [...new Set(state.entries.map((e) => e.party).filter(Boolean))];
-      query = (await api("ask", { question, today: state.today, parties })).query;
+      query = (await api("ask", { question, today, parties })).query;
     } else {
       const index = t("ask_examples").indexOf(question);
       if (index < 0) return $("answer").replaceChildren(h("p", {}, t("ask_demo")));
-      query = exampleQuery(index, state.today);
+      query = exampleQuery(index, today);
     }
     showAnswer(query);
   } catch (error) {

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  categoryTotals, findDuplicate, monthFacts, previousMonth, runQuery, splitByCategory, toEntry, totals, withBalance,
+  categoryTotals, dayOfPage, findDuplicate, monthFacts, previousMonth, runQuery, splitByCategory, toEntry, totals, withBalance,
 } from "../public/js/books.js";
 import { settle } from "../public/js/checks.js";
 
@@ -79,4 +79,10 @@ test("a settled reading becomes an entry", () => {
   assert.equal(e.amount, 30_000);
   assert.equal(e.category, "packaging");
   assert.equal(e.payment, "bank");
+});
+
+test("a question asked on an older page is about that month", () => {
+  assert.equal(dayOfPage("2026-12", "2027-03-20"), "2026-12-31");
+  assert.equal(dayOfPage("2027-02", "2027-03-20"), "2027-02-28");
+  assert.equal(dayOfPage("2027-03", "2027-03-20"), "2027-03-20");
 });
